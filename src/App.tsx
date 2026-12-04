@@ -80,7 +80,7 @@ function App() {
   return (
     <>
       <CssBaseline />
-      <Box sx={{ textAlign: "center", mx: 2 }}>
+      {/* <Box sx={{ textAlign: "center", mx: 2 }}>
         <TextField
           name="url"
           label="URL"
@@ -115,6 +115,11 @@ function App() {
             </Typography>
           }
         />
+      </Box> */}
+      <Box sx={{ mx: 2, my: 1 }}>
+        <Typography variant="subtitle2" fontWeight="bold">
+          Connect Widget
+        </Typography>
       </Box>
       <Divider />
       <Box sx={{ mx: 2, my: 1 }}>
