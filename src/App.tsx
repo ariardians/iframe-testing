@@ -11,6 +11,7 @@ import {
 } from "@mui/material";
 import CssBaseline from "@mui/material/CssBaseline";
 import { useEffect, useRef, useState } from "react";
+import ConnectWidget from "./ConnectWidget";
 import { startConsentBridge } from "./oneTrustConsent";
 import { startHeightListener } from "./iframeHeight";
 
@@ -186,7 +187,7 @@ function App() {
       </Box>
       <Divider />
       {/* height starts at 100vh; iframeHeight.ts overrides it from Connect's postMessage */}
-      <iframe
+      {/* <iframe
         key={reloadKey}
         ref={frameRef}
         src={url}
@@ -199,7 +200,8 @@ function App() {
           border: "none",
         }}
         allow="fullscreen; clipboard-write"
-      />
+      /> */}
+      <ConnectWidget />
       <div id="ot-sdk-cookie-policy" style={{ display: "none" }}></div>
     </>
   );
