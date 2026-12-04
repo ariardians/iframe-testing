@@ -7,7 +7,7 @@ export default function ConnectWidget() {
   useEffect(() => {
     const script = document.createElement("script");
     script.src =
-      "https://connect-enduser-qa2.ifmsystems.com/widget/connect-widget.js";
+      "https://connect-enduser-dev.ifmsystems.com/widget/connect-widget.js";
     script.charset = "utf-8";
     script.dataset.franchise = "TOYO";
     script.dataset.market = "ES";
